@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание сайтов — Акция 2026 | Любой сайт за 20 000  сом</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">◆</span> WebCraft
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#pricing">Цены</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Оставить заявку</a>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#portfolio">Портфолио</a></li>
+            <li><a href="#pricing">Цены</a></li>
+            <li><a href="#contact">Контакты</a></li>
+            <li><a href="#contact" class="nav-cta">Оставить заявку</a></li>
+        </ul>
+    </div>
+
+    <!-- Герой секция -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                🔥 Акция 2026 — Домен + Хостинг в подарок!
+            </div>
+            <h1 class="hero-title">
+                Создаём сайты,<br>
+                которые <span class="gradient-text">продают</span>
+            </h1>
+            <p class="hero-subtitle">
+                В честь начала 2026 года — сайт любого вида всего за
+            </p>
+            <div class="hero-price">
+                <span class="price-old">от 50 000  сом</span>
+                <span class="price-new">20 000  сом</span>
+            </div>
+            <div class="hero-gift">
+                🎁 + Домен и хостинг на 1 год в подарок!
+            </div>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary btn-glow">
+                    Заказать сайт со скидкой
+                    <span class="btn-arrow">→</span>
+                </a>
+                <a href="#portfolio" class="btn btn-outline">Смотреть работы</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="350">0</span>+
+                    <span class="stat-label">Сайтов создано</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="98">0</span>%
+                    <span class="stat-label">Довольных клиентов</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="7">0</span> лет
+                    <span class="stat-label">На рынке</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Быстро</h3>
+                    <p>Готовый сайт за 5-14 дней. Не заставляем ждать месяцами.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="100">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Красиво</h3>
+                    <p>Современный дизайн, который выделит вас среди конкурентов.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="200">
+                    <div class="feature-icon">📱</div>
+                    <h3>Адаптивно</h3>
+                    <p>Идеально выглядит на всех устройствах — от телефона до ПК.</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-delay="300">
+                    <div class="feature-icon">🔍</div>
+                    <h3>SEO-оптимизация</h3>
+                    <p>Сайт, который находят в поиске. Базовая SEO включена.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Наши услуги</span>
+                <h2 class="section-title">Создаём сайты <span class="gradient-text">любого типа</span></h2>
+                <p class="section-subtitle">От простых лендингов до сложных интернет-магазинов — всё по единой акционной цене</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">🚀</div>
+                    </div>
+                    <h3>Landing Page</h3>
+                    <p>Продающая одностраничная страница для вашего продукта или услуги</p>
+                    <ul class="service-features">
+                        <li>✓ Продающая структура</li>
+                        <li>✓ Форма заявки</li>
+                        <li>✓ Интеграция аналитики</li>
+                        <li>✓ Мобильная версия</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="old">от 30 000  сом</span>
+                        <span class="new">20 000  сом</span>
+                    </div>
+                </div>
+                <div class="service-card popular">
+                    <div class="popular-badge">Популярное</div>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">💼</div>
+                    </div>
+                    <h3>Корпоративный сайт</h3>
+                    <p>Многостраничный сайт для компании с полным функционалом</p>
+                    <ul class="service-features">
+                        <li>✓ До 10 страниц</li>
+                        <li>✓ Система управления</li>
+                        <li>✓ Блог / Новости</li>
+                        <li>✓ Контактные формы</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="old">от 80 000  сом</span>
+                        <span class="new">20 000  сом</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">🛒</div>
+                    </div>
+                    <h3>Интернет-магазин</h3>
+                    <p>Полноценный онлайн-магазин с корзиной и оплатой</p>
+                    <ul class="service-features">
+                        <li>✓ Каталог товаров</li>
+                        <li>✓ Корзина и оплата</li>
+                        <li>✓ Личный кабинет</li>
+                        <li>✓ Уведомления</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="old">от 120 000  сом</span>
+                        <span class="new">20 000  сом</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">📋</div>
+                    </div>
+                    <h3>Сайт-визитка</h3>
+                    <p>Элегантная онлайн-визитка для специалиста или компании</p>
+                    <ul class="service-features">
+                        <li>✓ Стильный дизайн</li>
+                        <li>✓ Портфолио</li>
+                        <li>✓ Контакты и карта</li>
+                        <li>✓ Соцсети</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="old">от 20 000  сом</span>
+                        <span class="new">20 000  сом</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">📰</div>
+                    </div>
+                    <h3>Блог / Медиа</h3>
+                    <p>Контентный сайт с удобной системой публикаций</p>
+                    <ul class="service-features">
+                        <li>✓ CMS система</li>
+                        <li>✓ Категории и теги</li>
+                        <li>✓ Комментарии</li>
+                        <li>✓ RSS-лента</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="old">от 40 000  сом</span>
+                        <span class="new">20 000  сом</span>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon-wrap">
+                        <div class="service-icon">🎓</div>
+                    </div>
+                    <h3>Образовательный</h3>
+                    <p>Платформа для онлайн-курсов и обучающих материалов</p>
+                    <ul class="service-features">
+                        <li>✓ Курсы и уроки</li>
+                        <li>✓ Личный кабинет</li>
+                        <li>✓ Тесты и задания</li>
+                        <li>✓ Сертификаты</li>
+                    </ul>
+                    <div class="service-price">
+                        <span class="old">от 100 000  сом</span>
+                        <span class="new">20 000  сом</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Процесс работы -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Как мы работаем</span>
+                <h2 class="section-title">4 простых шага <span class="gradient-text">к вашему сайту</span></h2>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Заявка</h3>
+                        <p>Вы оставляете заявку, мы связываемся с вами и обсуждаем детали проекта</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Дизайн</h3>
+                        <p>Создаём уникальный дизайн-макет и согласовываем его с вами</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Разработка</h3>
+                        <p>Верстаем и программируем сайт с полным функционалом</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Запуск</h3>
+                        <p>Размещаем сайт на хостинге и передаём вам все доступы</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Портфолио -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Наши работы</span>
+                <h2 class="section-title">Примеры <span class="gradient-text">наших проектов</span></h2>
+            </div>
+            <div class="portfolio-grid">
+                <a href="https://beetech.kz/" target="_blank" class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);">
+                        <div class="portfolio-overlay">
+                            <span>Мероприятие</span>
+                        </div>
+                        <div class="portfolio-mockup">
+                            <div class="mockup-header"></div>
+                            <div class="mockup-hero"></div>
+                            <div class="mockup-grid">
+                                <div></div><div></div><div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h4>BeeTech</h4>
+                    <p>Техническое мероприятие: менторство, воркшопы, нетворкинг</p>
+                </a>
+                <a href="https://ratinovclinic.kg/" target="_blank" class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">
+                        <div class="portfolio-overlay">
+                            <span>Медицинский</span>
+                        </div>
+                        <div class="portfolio-mockup">
+                            <div class="mockup-header"></div>
+                            <div class="mockup-hero"></div>
+                            <div class="mockup-cards">
+                                <div></div><div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h4>Клиника доктора Ратинова</h4>
+                    <p>Безоперационное лечение позвоночника и суставов</p>
+                </a>
+                <a href="https://kyrgyzriders.com/" target="_blank" class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="portfolio-overlay">
+                            <span>Туризм</span>
+                        </div>
+                        <div class="portfolio-mockup">
+                            <div class="mockup-header"></div>
+                            <div class="mockup-hero"></div>
+                            <div class="mockup-text"></div>
+                        </div>
+                    </div>
+                    <h4>Kyrgyz Riders</h4>
+                    <p>Приключенческие туры по Кыргызстану</p>
+                </a>
+                <a href="https://www.esta.kg/" target="_blank" class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="portfolio-overlay">
+                            <span>Корпоративный</span>
+                        </div>
+                        <div class="portfolio-mockup">
+                            <div class="mockup-header"></div>
+                            <div class="mockup-hero"></div>
+                            <div class="mockup-list">
+                                <div></div><div></div><div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h4>ESTA</h4>
+                    <p>Пошив одежды на заказ в Кыргызстане</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Акционный баннер -->
+    <section class="promo-banner">
+        <div class="container">
+            <div class="promo-content">
+                <div class="promo-timer-wrap">
+                    <span class="promo-fire">🔥</span>
+                    <h2>Акция ограничена!</h2>
+                    <p>До конца акции осталось:</p>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="days">00</span>
+                            <span class="countdown-label">дней</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">часов</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">минут</span>
+                        </div>
+                        <div class="countdown-separator">:</div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="seconds">00</span>
+                            <span class="countdown-label">секунд</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="promo-offer">
+                    <div class="promo-price-block">
+                        <span class="promo-label">Сайт любого вида</span>
+                        <div class="promo-price">
+                            <span class="promo-old">от 50 000  сом</span>
+                            <span class="promo-new">20 000  сом</span>
+                        </div>
+                        <span class="promo-save">Экономия до 105 000  сом</span>
+                        <span class="promo-gift">🎁 Домен + хостинг на 1 год в подарок!</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary btn-glow btn-large">
+                        Успеть заказать →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Отзывы</span>
+                <h2 class="section-title">Что говорят <span class="gradient-text">наши клиенты</span></h2>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Заказали лендинг для нашей доставки еды. Сделали за 5 дней, дизайн — огонь! Конверсия выросла на 40%. Рекомендуем!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">АК</div>
+                        <div>
+                            <strong>Алексей К.</strong>
+                            <span>FoodExpress</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Нужен был интернет-магазин. Ребята сделали всё под ключ — каталог, оплата, доставка. Работает идеально, клиенты довольны!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">МС</div>
+                        <div>
+                            <strong>Мария С.</strong>
+                            <span>BeautyShop</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Корпоративный сайт для юридической фирмы. Строго, солидно, профессионально. Клиенты стали больше доверять. Спасибо!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">ДВ</div>
+                        <div>
+                            <strong>Дмитрий В.</strong>
+                            <span>LegalPro</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Частые <span class="gradient-text">вопросы</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Почему так дёшево — это реально?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да! Это акция в честь начала 2026 года. Мы хотим привлечь новых клиентов и расширить портфолио. Качество остаётся на высшем уровне — просто снижена наценка.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Сколько времени занимает создание сайта?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>В среднем 5-14 рабочих дней в зависимости от сложности проекта. Лендинг — 5-7 дней, интернет-магазин — 10-14 дней.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Включён ли хостинг и домен?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да! В рамках акции домен и хостинг на 1 год идут в подарок! Мы полностью настроим всё за вас.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Будет ли поддержка после запуска?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Да! Мы предоставляем 30 дней бесплатной поддержки после запуска. Далее — по договорённости.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        Как происходит оплата?
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Предоплата 50% перед началом работ, оставшиеся 50% — после утверждения готового сайта. Работаем по договору.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакт -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-tag">Связаться с нами</span>
+                    <h2 class="section-title">Готовы начать <span class="gradient-text">проект?</span></h2>
+                    <p>Оставьте заявку и получите бесплатную консультацию. Мы свяжемся с вами в течение 30 минут!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>Телефон</strong>
+                                <a href="tel:+996995995860">+996 995 995 860</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:aminhanjob@gmail.com">aminhanjob@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <div>
+                                <strong>Telegram</strong>
+                                <a href="https://t.me/aiskairr">@aiskairr</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d731.194254091077!2d74.61731784892505!3d42.85644130125978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2skg!4v1771226095279!5m2!1sru!2skg" width="100%" height="200" style="border:0; border-radius: 12px; margin-top: 24px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Телефон" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="type" required>
+                            <option value="" disabled selected>Тип сайта</option>
+                            <option value="landing">Landing Page</option>
+                            <option value="corporate">Корпоративный сайт</option>
+                            <option value="shop">Интернет-магазин</option>
+                            <option value="business-card">Сайт-визитка</option>
+                            <option value="blog">Блог / Медиа</option>
+                            <option value="education">Образовательный</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" placeholder="Расскажите о вашем проекте..." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-glow btn-full">
+                        Отправить заявку
+                        <span class="btn-arrow">→</span>
+                    </button>
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">◆</span> WebCraft
+                    </a>
+                    <p>Создаём современные сайты, которые работают на ваш бизнес.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#services">Услуги</a>
+                    <a href="#portfolio">Портфолио</a>
+                    <a href="#pricing">Цены</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 WebCraft. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Быстрые контакты -->
+    <div class="quick-contacts" aria-label="Быстрые контакты">
+        <a class="quick-contact instagram" href="https://www.instagram.com/aiskairr/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Instagram_logo_2022.svg/330px-Instagram_logo_2022.svg.png" alt="Instagram">
+        </a>
+        <a class="quick-contact telegram" href="https://t.me/aiskairr" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/1280px-Telegram_logo.svg.png" alt="Telegram">
+        </a>
+        <a class="quick-contact phone" href="tel:+996995995860" aria-label="Позвонить по номеру +996995995860">📞</a>
+    </div>
+
+    <!-- Кнопка вверх -->
+    <button class="back-to-top" id="backToTop" aria-label="Наверх">↑</button>
+
+    <!-- Успешная отправка -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✅</div>
+            <h3>Заявка отправлена!</h3>
+            <p>Мы свяжемся с вами в течение 30 минут</p>
+            <button class="btn btn-primary" onclick="closeModal()">Отлично!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
